@@ -1,0 +1,37 @@
+/* The Old Study — page shell. The game itself is one 1280x720 canvas,
+   scaled to fit the window while keeping its aspect ratio. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #17110d;
+  background: radial-gradient(1200px 700px at 50% 30%, #2b2016 0%, #17110d 70%);
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #e8dcc4;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+#game {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px #4a3826;
+  cursor: crosshair;
+  background: #241a12;
+}
+#fallback {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #b7a582;
+}
+::selection { background: #c9a227; color: #241a12; }
